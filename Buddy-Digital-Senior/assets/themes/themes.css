@@ -1,0 +1,145 @@
+/**
+ * Unified Theme System - CSS Custom Variable Tokens
+ * Implements 6 visual personalities: Spatial (Default), Liquid Glass, Aurora, Dark, Light, System.
+ */
+
+/* ====================================================
+   1. SPATIAL THEME (Default: Apple VisionOS Glassmorphism)
+   ==================================================== */
+html[data-theme="Spatial"], :root {
+    --bg-primary: radial-gradient(circle at 50% 50%, #0d1222 0%, #05070d 100%);
+    --bg-secondary: rgba(255, 255, 255, 0.04);
+    --border-glass: rgba(255, 255, 255, 0.1);
+    --border-light: rgba(255, 255, 255, 0.05);
+    --border-medium: rgba(255, 255, 255, 0.08);
+    --glow-primary: #0072ff;
+    --glow-secondary: #00f2fe;
+    --glow-tertiary: #7f00ff;
+    --glow-primary-alpha: rgba(0, 114, 255, 0.25);
+    --text-primary: #ffffff;
+    --text-secondary: #b0c4de;
+    --text-tertiary: #677b93;
+    --box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+    --glass-blur: blur(25px) saturate(190%);
+}
+
+/* ====================================================
+   2. LIQUID GLASS THEME (High Gloss & Cyan Saturation)
+   ==================================================== */
+html[data-theme="Liquid Glass"] {
+    --bg-primary: linear-gradient(135deg, #020914 0%, #0b1a30 100%);
+    --bg-secondary: rgba(0, 242, 254, 0.03);
+    --border-glass: rgba(0, 242, 254, 0.2);
+    --border-light: rgba(0, 242, 254, 0.08);
+    --border-medium: rgba(0, 242, 254, 0.15);
+    --glow-primary: #00f2fe;
+    --glow-secondary: #0072ff;
+    --glow-tertiary: #00e676;
+    --glow-primary-alpha: rgba(0, 242, 254, 0.3);
+    --text-primary: #ffffff;
+    --text-secondary: #80deea;
+    --text-tertiary: #006064;
+    --box-shadow: 0 35px 80px rgba(0, 242, 254, 0.15), inset 0 2px 4px rgba(0, 242, 254, 0.25);
+    --glass-blur: blur(16px) saturate(220%);
+}
+
+/* ====================================================
+   3. AURORA THEME (Purple / Green Shifting Glows)
+   ==================================================== */
+html[data-theme="Aurora"] {
+    --bg-primary: radial-gradient(circle at 10% 20%, #1a0b2e 0%, #0d0517 90%);
+    --bg-secondary: rgba(127, 0, 255, 0.03);
+    --border-glass: rgba(127, 0, 255, 0.15);
+    --border-light: rgba(127, 0, 255, 0.06);
+    --border-medium: rgba(127, 0, 255, 0.12);
+    --glow-primary: #7f00ff;
+    --glow-secondary: #e040fb;
+    --glow-tertiary: #00e5ff;
+    --glow-primary-alpha: rgba(127, 0, 255, 0.25);
+    --text-primary: #ffffff;
+    --text-secondary: #d1c4e9;
+    --text-tertiary: #5e35b1;
+    --box-shadow: 0 40px 90px rgba(127, 0, 255, 0.2), inset 0 1px 2px rgba(224, 64, 251, 0.2);
+    --glass-blur: blur(20px) saturate(180%);
+}
+
+/* ====================================================
+   4. DARK THEME (Minimal Matte Dark Space Mode)
+   ==================================================== */
+html[data-theme="Dark"] {
+    --bg-primary: #0a0b0d;
+    --bg-secondary: rgba(30, 32, 38, 0.4);
+    --border-glass: rgba(255, 255, 255, 0.06);
+    --border-light: rgba(255, 255, 255, 0.03);
+    --border-medium: rgba(255, 255, 255, 0.05);
+    --glow-primary: #1e88e5;
+    --glow-secondary: #00bcd4;
+    --glow-tertiary: #ffb300;
+    --glow-primary-alpha: rgba(30, 136, 229, 0.2);
+    --text-primary: #e0e0e0;
+    --text-secondary: #9e9e9e;
+    --text-tertiary: #424242;
+    --box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+    --glass-blur: blur(8px);
+}
+
+/* ====================================================
+   5. LIGHT THEME (Frosted Bright Day Mode)
+   ==================================================== */
+html[data-theme="Light"] {
+    --bg-primary: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+    --bg-secondary: rgba(255, 255, 255, 0.45);
+    --border-glass: rgba(0, 0, 0, 0.08);
+    --border-light: rgba(0, 0, 0, 0.04);
+    --border-medium: rgba(0, 0, 0, 0.06);
+    --glow-primary: #0072ff;
+    --glow-secondary: #00c6ff;
+    --glow-tertiary: #7f00ff;
+    --glow-primary-alpha: rgba(0, 114, 255, 0.1);
+    --text-primary: #1c202e;
+    --text-secondary: #4e5d78;
+    --text-tertiary: #8c9ba5;
+    --box-shadow: 0 20px 45px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    --glass-blur: blur(30px) saturate(190%);
+}
+
+/* ====================================================
+   6. SYSTEM THEME (Auto OS Dark/Light media parser)
+   ==================================================== */
+@media (prefers-color-scheme: dark) {
+    html[data-theme="System"] {
+        --bg-primary: radial-gradient(circle at 50% 50%, #0d1222 0%, #05070d 100%);
+        --bg-secondary: rgba(255, 255, 255, 0.04);
+        --border-glass: rgba(255, 255, 255, 0.1);
+        --border-light: rgba(255, 255, 255, 0.05);
+        --border-medium: rgba(255, 255, 255, 0.08);
+        --glow-primary: #0072ff;
+        --glow-secondary: #00f2fe;
+        --glow-tertiary: #7f00ff;
+        --glow-primary-alpha: rgba(0, 114, 255, 0.25);
+        --text-primary: #ffffff;
+        --text-secondary: #b0c4de;
+        --text-tertiary: #677b93;
+        --box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+        --glass-blur: blur(25px) saturate(190%);
+    }
+}
+
+@media (prefers-color-scheme: light) {
+    html[data-theme="System"] {
+        --bg-primary: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+        --bg-secondary: rgba(255, 255, 255, 0.45);
+        --border-glass: rgba(0, 0, 0, 0.08);
+        --border-light: rgba(0, 0, 0, 0.04);
+        --border-medium: rgba(0, 0, 0, 0.06);
+        --glow-primary: #0072ff;
+        --glow-secondary: #00c6ff;
+        --glow-tertiary: #7f00ff;
+        --glow-primary-alpha: rgba(0, 114, 255, 0.1);
+        --text-primary: #1c202e;
+        --text-secondary: #4e5d78;
+        --text-tertiary: #8c9ba5;
+        --box-shadow: 0 20px 45px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+        --glass-blur: blur(30px) saturate(190%);
+    }
+}
